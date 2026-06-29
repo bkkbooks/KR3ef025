@@ -1,0 +1,308 @@
+canonical_identifier: bkk:krp/KR3ef025/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ef025/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 傷寒論集成
+  identifiers:
+    krp: KR3ef025
+  tags:
+    kr-categories: KR3ef
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ef025.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3ef025_001-jc.yaml, hash: 'sha256:ea002aed76f33c53de714ec052fe8cd49975a0d224499044e8846b2d7c298cfc'}
+  - {seq: 2, filename: KR3ef025_002-jc.yaml, hash: 'sha256:f2ff220f93094256308031dd6bf41f2d213718064c5288fa00843fb30538764a'}
+  - {seq: 3, filename: KR3ef025_003-jc.yaml, hash: 'sha256:fd577ccc4b2f5015b1a0c78233ed82cd64bd9ed4cea515d2d5f4165133ecc069'}
+  - {seq: 4, filename: KR3ef025_004-jc.yaml, hash: 'sha256:15b10ac1a0cdc03a4d174b894e49c92a7760735fd7648f2beea115098bee1e31'}
+  - {seq: 5, filename: KR3ef025_005-jc.yaml, hash: 'sha256:319922cef6b1ac5fee3165d250b364499d1ab83bc68cb29e3459509875015414'}
+  - {seq: 6, filename: KR3ef025_006-jc.yaml, hash: 'sha256:4d817ed37ec4625eb2075176d91fa2db17790e5629303339b3650854ef8ec04b'}
+  - {seq: 7, filename: KR3ef025_007-jc.yaml, hash: 'sha256:562be1f4635d705a49ff48392786706394e4c4f096bf0f5e373f1191074722cc'}
+  - {seq: 8, filename: KR3ef025_008-jc.yaml, hash: 'sha256:c2fa91db2c64befd548cf3e630f69502d2fda58ce4e41801431a1b3007a51093'}
+  - {seq: 9, filename: KR3ef025_009-jc.yaml, hash: 'sha256:29f1c43632685254b4f987998072129fbbab52c2606b82227114dac748ae82c6'}
+  - {seq: 10, filename: KR3ef025_010-jc.yaml, hash: 'sha256:8b52794e3154ac7ce6bce270266f1d81b3cd4622a637eab7b0eef7e9d5942795'}
+  - {seq: 11, filename: KR3ef025_011-jc.yaml, hash: 'sha256:d1ea5cc55a3f7f0392a4cade9766f4155d08b8be26eb83966214e03536746378'}
+  - {seq: 12, filename: KR3ef025_012-jc.yaml, hash: 'sha256:32076de6a65de45b6b1c7d1da2537b272f615b9faba6c69fd4722537204f76b6'}
+  - {seq: 13, filename: KR3ef025_013-jc.yaml, hash: 'sha256:8354f8eedc400f3ef2305698e78dc443cfcfb51ac85c16d77f948bea708a6372'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ef025_001-jc.markers.yaml, hash: 'sha256:43f983d93a051b815be04f53ac5144eb5bcbcf27ef42e3f333299817a41c2548'}
+  - {seq: 2, role: markers, filename: assets/KR3ef025_002-jc.markers.yaml, hash: 'sha256:4a3e1b211938c86f73a22ef01c6d4c2cbdce423e8adfe9a996d31d3d85e5883b'}
+  - {seq: 3, role: markers, filename: assets/KR3ef025_003-jc.markers.yaml, hash: 'sha256:e571093371493ad025fd953030011469da0d7a86f885731ab8a4ed99082f3939'}
+  - {seq: 4, role: markers, filename: assets/KR3ef025_004-jc.markers.yaml, hash: 'sha256:989b9718dcaf0ffcff0d1837d7c141ca15dfeb4342d896e28c7101616528dc3c'}
+  - {seq: 5, role: markers, filename: assets/KR3ef025_005-jc.markers.yaml, hash: 'sha256:aa038538e179d876781d676b2f47cf3d507a09d6d9f7c6cc0615859cf086dbbc'}
+  - {seq: 6, role: markers, filename: assets/KR3ef025_006-jc.markers.yaml, hash: 'sha256:92d9499f86e05193ac6109021e99eeb3ed8a7abccd3e61a637de84faf7334b7a'}
+  - {seq: 7, role: markers, filename: assets/KR3ef025_007-jc.markers.yaml, hash: 'sha256:5e340da53a87dec2217218083ef0d3e083512d350582c1c8495a769604ab0d58'}
+  - {seq: 8, role: markers, filename: assets/KR3ef025_008-jc.markers.yaml, hash: 'sha256:c3f98f09527b9457c7cbf06125a84c1b2ee9f5e5483dea2e1cc6bfbee6f7a7a0'}
+  - {seq: 9, role: markers, filename: assets/KR3ef025_009-jc.markers.yaml, hash: 'sha256:aef8b6812f9929bdb2bd3e8c394fd2813acfdbcd2dce52186ae90610c7a409bf'}
+  - {seq: 10, role: markers, filename: assets/KR3ef025_010-jc.markers.yaml, hash: 'sha256:c9fba4742717f4c0a9cd61f53671c78732b2906dbe145045a095d0ed9a0fab41'}
+  - {seq: 11, role: markers, filename: assets/KR3ef025_011-jc.markers.yaml, hash: 'sha256:bb108d6fcf6cb787aaf99b71d9ccdaa1f2581b1e62aa687000fbe3687dee6903'}
+  - {seq: 12, role: markers, filename: assets/KR3ef025_012-jc.markers.yaml, hash: 'sha256:d98b4aa2ef0b8975cc6f2f061da65ed2eb2d759de13af217b0d2d22bb27ae014'}
+  - {seq: 13, role: markers, filename: assets/KR3ef025_013-jc.markers.yaml, hash: 'sha256:393f90ed6564000d4b6f77b496bffb97f48a6351acb17e70c4e265438ed0155f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ef025_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 959
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ef025_jc_000-d3.h1s1
+    span:
+    - front
+    - 959
+    - 1665
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ef025_jc_NaN-d4.h1s1
+    span:
+    - body
+    - 0
+    - 6170
+  label: 首卷
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ef025_jc_NaN-d4d2
+    span:
+    - body
+    - 2
+    - 596
+  label: 張仲景自序解
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ef025_jc_NaN-d4d3
+    span:
+    - body
+    - 596
+    - 6170
+  label: 傷寒雜病論集
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ef025_jc_001-d5.h1s1
+    span:
+    - body
+    - 0
+    - 21897
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ef025_jc_001-d5d2
+    span:
+    - body
+    - 2
+    - 21897
+  label: 辨太陽病脈證並治上第一
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ef025_jc_002-d6.h1s1
+    span:
+    - body
+    - 0
+    - 20358
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ef025_jc_002-d6d2
+    span:
+    - body
+    - 2
+    - 20358
+  label: 辨太陽病脈證並治中第二
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ef025_jc_003-d7.h1s1
+    span:
+    - body
+    - 0
+    - 23587
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ef025_jc_004-d8.h1s1
+    span:
+    - body
+    - 0
+    - 13905
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ef025_jc_004-d8d2
+    span:
+    - body
+    - 2
+    - 13905
+  label: 辨太陽病脈證並治下第三
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ef025_jc_005-d9.h1s1
+    span:
+    - body
+    - 0
+    - 9568
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ef025_jc_006-d10.h1s1
+    span:
+    - body
+    - 0
+    - 9827
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ef025_jc_006-d10d2
+    span:
+    - body
+    - 2
+    - 9827
+  label: 辨陽明病脈證並治第四
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ef025_jc_007-d11.h1s1
+    span:
+    - body
+    - 0
+    - 8428
+  label: 卷七
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3ef025_jc_007-d11d262
+    span:
+    - body
+    - 7304
+    - 8428
+  label: 辨少陽病脈證並治第九
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ef025_jc_008-d12.h1s1
+    span:
+    - body
+    - 0
+    - 10805
+  label: 卷八
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3ef025_jc_008-d12d2
+    span:
+    - body
+    - 2
+    - 2102
+  label: 辨太陰病脈證並治第六
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ef025_jc_008-d12d3
+    span:
+    - body
+    - 2102
+    - 10805
+  label: 辨少陰病脈證並治第七
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ef025_jc_009-d13.h1s1
+    span:
+    - body
+    - 0
+    - 6423
+  label: 卷九
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3ef025_jc_009-d13d2
+    span:
+    - body
+    - 2
+    - 6423
+  label: 辨厥陰病脈證並治第十二
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ef025_jc_010-d14.h1s1
+    span:
+    - body
+    - 0
+    - 4863
+  label: 卷十
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3ef025_jc_010-d14d2
+    span:
+    - body
+    - 2
+    - 3114
+  label: 辨霍亂病脈證並治第十三
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ef025_jc_010-d14d3
+    span:
+    - body
+    - 3114
+    - 4863
+  label: 辨陰陽易差後勞復病脈證並治第十四
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ef025_jc_000-d15.h1s1
+    span:
+    - body
+    - 0
+    - 584
+  label: 跋
+  type: section
+  level: 1
+hash: sha256:c61809158685d61690d6a8c53b3908472afb73544d02241976bdf5853aa5d314
