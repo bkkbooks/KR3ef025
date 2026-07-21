@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 1, filename: KR3ef025_001-jc.yaml, hash: 'sha256:ea002aed76f33c53de714ec052fe8cd49975a0d224499044e8846b2d7c298cfc'}
+  - {seq: 1, filename: KR3ef025_001-jc.yaml, hash: 'sha256:1fa226dcce68f5459b60b623003abb54193d76922fe7ec8dc58c0b30e467e19b'}
   - {seq: 2, filename: KR3ef025_002-jc.yaml, hash: 'sha256:f2ff220f93094256308031dd6bf41f2d213718064c5288fa00843fb30538764a'}
   - {seq: 3, filename: KR3ef025_003-jc.yaml, hash: 'sha256:fd577ccc4b2f5015b1a0c78233ed82cd64bd9ed4cea515d2d5f4165133ecc069'}
   - {seq: 4, filename: KR3ef025_004-jc.yaml, hash: 'sha256:15b10ac1a0cdc03a4d174b894e49c92a7760735fd7648f2beea115098bee1e31'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 12, filename: KR3ef025_012-jc.yaml, hash: 'sha256:32076de6a65de45b6b1c7d1da2537b272f615b9faba6c69fd4722537204f76b6'}
   - {seq: 13, filename: KR3ef025_013-jc.yaml, hash: 'sha256:8354f8eedc400f3ef2305698e78dc443cfcfb51ac85c16d77f948bea708a6372'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ef025_001-jc.markers.yaml, hash: 'sha256:43f983d93a051b815be04f53ac5144eb5bcbcf27ef42e3f333299817a41c2548'}
+  - {seq: 1, role: markers, filename: assets/KR3ef025_001-jc.markers.yaml, hash: 'sha256:be2d4d24ea830c8cc9d2fa572bc2b1835ee45a1f978f9642895e089a421810bb'}
   - {seq: 2, role: markers, filename: assets/KR3ef025_002-jc.markers.yaml, hash: 'sha256:cee0ab59582117977a9268ddf0bd1b5ab7a373175c294c331f41b3e463a52fa8'}
   - {seq: 3, role: markers, filename: assets/KR3ef025_003-jc.markers.yaml, hash: 'sha256:e9a2030f9557ffd16f1333b4cf6494588ed2d13bc56ec57a0fb80b6c0cde9628'}
   - {seq: 4, role: markers, filename: assets/KR3ef025_004-jc.markers.yaml, hash: 'sha256:44450b1905c4fbf1b6954b77f3b87f820f393410c91cb245f413e426983bedb3'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 1
     marker_id: KR3ef025_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 959
   label: 序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 1
     marker_id: KR3ef025_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 959
     - 1665
   label: 序
@@ -305,4 +305,4 @@ table_of_contents:
   label: 跋
   type: section
   level: 1
-hash: sha256:83dfb1ecaa0abb886af6f6750c3afae6d7d2c7dc4667a2b985744b11f6a38f2d
+hash: sha256:7c83dc66bdb2a3ba4043610b440a41b160b4ac31cbe4b85dfb55c84370885487

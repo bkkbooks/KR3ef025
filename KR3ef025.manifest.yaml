@@ -17,7 +17,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ef025_001.yaml, hash: 'sha256:8056a51d3762a1ee346efc688abdbe735646bfe4ef4ec0a80ec1db6838a81327'}
+  - {seq: 1, filename: KR3ef025_001.yaml, hash: 'sha256:0fe805ad2e0f68e799721b08fc29c609518d7df6bce724f0a339ea0a5ee095d1'}
   - {seq: 2, filename: KR3ef025_002.yaml, hash: 'sha256:a0f4d1e3d81a1543affb358206cf3445a52b49558e0c083e16273c90156577f2'}
   - {seq: 3, filename: KR3ef025_003.yaml, hash: 'sha256:0f6db7fca291a8756ce8014f15287d15076189cdb9d5b5dab05be9468707fe48'}
   - {seq: 4, filename: KR3ef025_004.yaml, hash: 'sha256:c87bb3dd290d2a28fabc6c8013f21728f5b3bd41f6c79dd31caed8ada6cd2b6d'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 12, filename: KR3ef025_012.yaml, hash: 'sha256:b65c6be3544e8747b2bda88ad1d4e293169eed0811fa1f5cd8f89196dc7ca5ee'}
   - {seq: 13, filename: KR3ef025_013.yaml, hash: 'sha256:63fbb649985d72746a0e337d64536aa20c38960c6e413683d264a4db01a5065a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ef025_001.markers.yaml, hash: 'sha256:9301d56124cb08b10bf96ec1d276a449636f7992b73f969d5f4a2965d44f21c3'}
+  - {seq: 1, role: markers, filename: assets/KR3ef025_001.markers.yaml, hash: 'sha256:8461a3095760ebae7e8ab51e4ec57e7b5fa6a0f04912df5ac06fd9b4347d81a6'}
   - {seq: 2, role: markers, filename: assets/KR3ef025_002.markers.yaml, hash: 'sha256:62b91b283390376cb866c1dc517e848bfb744808ede46217becb737d2892f06a'}
   - {seq: 3, role: markers, filename: assets/KR3ef025_003.markers.yaml, hash: 'sha256:d78224f6f77a5ab8a23a4b382d979994a44a5670505ec1439de88c85fe3038ce'}
   - {seq: 4, role: markers, filename: assets/KR3ef025_004.markers.yaml, hash: 'sha256:1b75619bf5c9155a160f9dc378ca3ce11927ee9900ecc725a2172517f76b116a'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 1
     marker_id: KR3ef025_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 959
   label: 序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 1
     marker_id: KR3ef025_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 959
     - 1665
   label: 序
@@ -305,7 +305,7 @@ table_of_contents:
   label: 跋
   type: section
   level: 1
-hash: sha256:a9e406c381d7c82b89ad5cf8ee74732805c5719cdca1610785959e9204645175
+hash: sha256:a0d070c337e9f919cfc764950ec31f3e73d90319ec8e25bac1fd04570b34cc70
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
